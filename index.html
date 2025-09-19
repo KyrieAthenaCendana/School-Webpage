@@ -1,30 +1,76 @@
-<!Doctype>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <title>Webpage Enhancement</title>
-    <style>
-      h1 {
-        font size: 24px;
-        font weight: bold;
-        color:#1E30FF;
-        font-family: Arial, sans-senrif; 
-        }
-      h2
-      {
-        margin-top: 20px;
-        }
-      #mission {
-      color:#32CD32;
-       }
-      #events {
-        color:#FFA07A
-          }
-        #Contact us {
-        color:#20B2AA;
-       }
-      
-        
+<head>
+  <meta charset="UTF-8">
+  <title>Sunnydale School</title>
+  <style>
+    h1 {
+      font-size: 24px;
+      font-weight: bold;
+      color: #1E90FF;
+      text-align: center;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    #mission {
+      color: #32CD32; 
+    }
+    #events {
+      color: #FFA07A; 
+    }
+    #contact {
+      color: #20B2AA; 
+    }
+    #upcoming-events {
+      background-color: #FFFFFF;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    .outdoor {
+      background-color: #AFEEEE;
+      padding: 5px;
+      border: 1px solid #B0E0E6;
+      margin: 5px 0;
+    }
+    .contact-box {
+      background-color: #f8f3f3;
+      padding: 10px;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+    li {
+      margin-bottom: 5px;
+    }
+    span {
+      font-weight: bold;
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <h1>Sunnydale School</h1>
+  <h2 id="mission">Mission Statement</h2>
+  <p>Our mission is to nurture lifelong learners and responsible citizens.</p>
+  <h2 id="events">Upcoming Events</h2>
+  <ul id="upcoming-events">
+    <li data-event-type="indoor" title="Event Type: Indoor">Science Fair - <span>June 10</span></li>
+    <li class="outdoor" data-event-type="outdoor" title="Event Type: Outdoor">Sports Day - <span>June 20</span></li>
+    <li data-event-type="indoor" title="Event Type: Indoor">Art Exhibition - <span>July 5</span></li>
+  </ul>
+  <h2 id="contact">Contact Us</h2>
+  <div class="contact-box">
+    <p>Email: <a href="mailto:info@sunnydaleschool.com" title="Click to copy email">info@sunnydaleschool.com</a></p>
+    <p>Phone: <a href="tel:+1234567890" title="Click to copy phone number">+1 234 567 890</a></p>
+  </div>
+
+</body>
+</html>
       
         
         
